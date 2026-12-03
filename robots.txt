@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://music.jaytreebooks.com/sitemap.xml
